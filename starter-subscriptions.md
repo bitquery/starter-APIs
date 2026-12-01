@@ -904,13 +904,13 @@ This subscription streams the latest USDT (TRC20) transfers on the TRON network.
 
 Sender is particular address. Uses the `Transfers` cube.
 
-▶️ [Sender is particular address](https://ide.bitquery.io/Sender-is-particular-address)
+▶️ [Sender is particular address](https://ide.bitquery.io/tron-transfers-stream-by-sender-address)
 
 #### Whale transfers of USDT on Tron
 
-The subscription query below fetches the whale transactions on the Tron network. We have used USDT address `TThzxNRLrW2Brp9DcTQU8i4Wd9udCWEdZ3`.
+The subscription query below fetches the whale transactions on the Tron network. We have used USDT address `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`.
 
-▶️ [Whale transfers of USDT on Tron](https://ide.bitquery.io/Whale-transfers-of-USDT-on-Tron)
+▶️ [Whale transfers of USDT on Tron](https://ide.bitquery.io/tron-usdt-whale-transfers-stream-10000-or-more)
 
 ### Price & OHLC
 
@@ -932,9 +932,9 @@ Crypto Trades API: one row per swap, with USD and supply. Filter `Pair.Market.Ne
 
 #### Monitor TRX address transactions
 
-The subscription query below fetches the transactions on the Tron network for the wallet address `TDqSquXBgUCLYvYC4XZgrprLK589dkhSCf`.
+The subscription query below fetches the transactions on the Tron network for the wallet address `TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa`.
 
-▶️ [Monitor TRX address transactions](https://ide.bitquery.io/monitor-TRX-address-transactions)
+▶️ [Monitor TRX address transactions](https://ide.bitquery.io/tron-transactions-stream-by-fee-payer-wallet)
 
 ### Events & Calls
 

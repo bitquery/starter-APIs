@@ -1423,7 +1423,7 @@ This query returns the latest token trades on the TRON network. Trading cube —
 
 This query allows you to track when tokens are launched on SunSwap using the `launchToDEX` function. It returns the most recent 10 token launches, displaying details such as the token address, transaction hash, block timestamp, and the method call signature.
 
-▶️ [Sunmpump launchtoDEX](https://ide.bitquery.io/sunmpump-launchtoDEX_1)
+▶️ [Sunmpump launchtoDEX](https://ide.bitquery.io/tron-sunpump-launch-to-dex-calls-latest-10)
 
 #### Sunswap v2 latest Trades — historical (beyond 30 days)
 
@@ -1447,7 +1447,7 @@ Fetches all the DEXs information on Tron network such as unique sellers, unique 
 
 Fetches the DEXs where a specific token is being traded on Tron network. Built from raw DEX trades, so it reaches back further than the Trading cube's ~30 days. For live prices prefer the Trading cube entries at the top of this section.
 
-▶️ [DEX Markets for a token — historical (beyond 30 days)](https://ide.bitquery.io/DEX-Markets-for-a-token_1)
+▶️ [DEX Markets for a token — historical (beyond 30 days)](https://ide.bitquery.io/tron-usdt-dex-markets-last-3-hours)
 
 #### First 100 buyers tron token — historical (beyond 30 days)
 
@@ -1491,25 +1491,25 @@ Retrieves the top 10 transfers by amount of the token `TXL6rJbvmjD46zeN1JssfgxvS
 
 Get the total fees (in SOL and USD) paid by a specific Tron account across all transfers.
 
-▶️ [Tron total txn fees paid by the Account](https://ide.bitquery.io/Tron-total-txn-fees-paid-by-the-Account)
+▶️ [Tron total txn fees paid by the Account](https://ide.bitquery.io/tron-total-fees-paid-by-wallet-1-day)
 
 #### Transfers of a wallet API
 
-Fetches the recent 10 transfers of a specific wallet address `TFXttAWURRrXrd9JvFPVLEh1esJK8NHxn7`.
+Fetches the recent 10 transfers of a specific wallet address `TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa`.
 
-▶️ [Transfers of a wallet API](https://ide.bitquery.io/Transfers-of-a-wallet-API)
+▶️ [Transfers of a wallet API](https://ide.bitquery.io/tron-wallet-latest-transfers-1-day)
 
 #### Tron Transaction fees paid by Account aggregated by currency
 
 Get total fees paid by a Tron account for transferring each type of token.
 
-▶️ [Tron Transaction fees paid by Account aggregated by currency](https://ide.bitquery.io/Tron-Transaction-fees-paid-by-Account-aggregated-by-currency)
+▶️ [Tron Transaction fees paid by Account aggregated by currency](https://ide.bitquery.io/tron-fees-paid-by-wallet-per-currency-1-day)
 
 #### Tron wallet transfers with transaction fees paid
 
 Track wallet token transfers and get the fees paid for each by the address.
 
-▶️ [Tron wallet transfers with transaction fees paid](https://ide.bitquery.io/tron-wallet-transfers-with-transaction-fees-paid)
+▶️ [Tron wallet transfers with transaction fees paid](https://ide.bitquery.io/tron-wallet-transfers-with-fees-paid-1-day)
 
 ### Balances & Holders
 
@@ -1559,13 +1559,13 @@ Returns balances for all the currecies owned by a wallet address. Use `Amount(se
 
 TRX balance in bonding curve based on dex trades. Calculated as `balance = in_sum - out_sum`
 
-▶️ [SunPump Bonding Curve TRX Balance](https://ide.bitquery.io/SunPump-Bonding-Curve-TRX-Balance)
+▶️ [SunPump Bonding Curve TRX Balance](https://ide.bitquery.io/tron-sunpump-bonding-curve-trx-balance-7-days)
 
 #### SunPump Historical Bonding Curve TRX Balance
 
 Calculated as `balance = in_sum - out_sum`
 
-▶️ [SunPump Historical Bonding Curve TRX Balance](https://ide.bitquery.io/SunPump-Historical-Bonding-Curve-TRX-Balance)
+▶️ [SunPump Historical Bonding Curve TRX Balance](https://ide.bitquery.io/tron-sunpump-bonding-curve-trx-balance-5-minute-history-7-days)
 
 ### Liquidity & Pools
 
